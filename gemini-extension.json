@@ -1,0 +1,13 @@
+{
+  "name": "par-card",
+  "version": "1.0.0",
+  "description": "Your golf rounds: scorecards hole by hole, scoring average, handicap trend, putts, fairways, greens and course history. Your own Par Card data, read-only; connect with a one-time code from the Par Card app. By Adelyons.",
+  "mcpServers": {
+    "parcard": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/parcard/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
